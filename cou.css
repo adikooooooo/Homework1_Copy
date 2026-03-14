@@ -1,0 +1,50 @@
+/* Skip link styling */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: yellow;
+  padding: 5px;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* Commented out existing li styling */
+/* li {
+   list-style-type: disc;
+   margin: 5px;
+} */
+
+/* Nav styling */
+nav {
+  display: inline-block;
+  width: 80%;
+}
+
+/* Only images inside nav */
+nav img {
+  width: 10%;
+}
+
+/* Grid styling */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-between;
+  align-items: start;
+  row-gap: 20px;
+}
+
+/* Images inside grid only */
+.grid img {
+  width: 100%;
+}
+
+/* Flex styling */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
